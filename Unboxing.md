@@ -1,1 +1,3 @@
 Under construction...
+
+<img src="https://github.com/GummiFactory/docs/blob/master/images/unboxing/suitcases.jpg" width="500">
