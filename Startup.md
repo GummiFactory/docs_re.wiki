@@ -9,7 +9,7 @@
     ![Startup pose](https://github.com/GummiFactory/docs_re/blob/master/images/startup/side.jpg)
 
 * Manually rotate actuator pulleys until tendons are resonably tight
-* Make sure tendons enter onto the actuator wheels as per images below:
+* Make sure the uni-directional tendons enter onto the actuator wheels as per images below:
     * Shoulder yaw
 
         <img src="https://github.com/GummiFactory/docs/blob/master/images/startup/shoulder_yaw.jpg" width="300">
