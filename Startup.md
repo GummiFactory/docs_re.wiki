@@ -1,6 +1,7 @@
 **Note:** These are startup instructions for the GummiArmRE product. For further information, and in particular for customising the arm, see the [GummiArmCE Wiki](https://github.com/GummiArmCE/docs/wiki).
 
-#### 1. Install ROS prerequisites and GummiArmCE packages, see GummiArmCE Wiki [Installing page](https://github.com/GummiArmCE/docs/wiki/Installing).
+#### 1. Install ROS prerequisites and GummiArmCE packages
+* See GummiArmCE Wiki [Installing page](https://github.com/GummiArmCE/docs/wiki/Installing).
 
 #### 2. Pre-tension the tendons
 * Move each joint to loosely match the start-up pose shown below:
