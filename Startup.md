@@ -35,7 +35,7 @@
 
 #### 3. Power and connect the USB hub to your computer
 
-#### 4. Power up
+#### 4. Power up the arm
 * Connect the 12V power supply (Jack connector)
 * Unblock the estop button (if blocked)
 
@@ -52,6 +52,8 @@
 * The arm will go through a startup sequence, tensioning each tendon, then to resting pose. 
 
      `roslaunch gummi_interface gummi.launch`
+
+* **Important:** Push the estop button if the arm does not startup as expected.
 
 #### 7. Startup HMI node 
 * This node starts up a visual interface for controlling the joint angles (and co-contractions)
