@@ -33,7 +33,7 @@
         <img src="https://github.com/GummiFactory/docs/blob/master/images/startup/shoulder_roll_left.jpg" width="300">
         <img src="https://github.com/GummiFactory/docs/blob/master/images/startup/shoulder_roll_right.jpg" width="300">
 
-#### 3. Connect the USB hub to your computer
+#### 3. Power and connect the USB hub to your computer
 
 #### 4. Power up
 * Connect the 12V power supply (Jack connector)
