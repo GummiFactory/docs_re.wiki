@@ -4,7 +4,7 @@
 * See GummiArmCE Wiki [Installing page](https://github.com/GummiArmCE/docs/wiki/Installing).
 
 #### 2. Position joints and pre-tension the tendons
-* Move each joint to loosely match the start-up pose shown below:
+* Move each joint to loosely (± 15 degrees) match the start-up pose shown below:
 
     ![Startup pose](https://github.com/GummiFactory/docs_re/blob/master/images/startup/side.jpg)
 
