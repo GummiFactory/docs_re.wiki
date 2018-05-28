@@ -2,7 +2,7 @@
 
 <img src="https://github.com/GummiFactory/docs/blob/master/images/unboxing/suitcases.jpg" width="500">
 
-2. Assemble base of structure, as shown below:
+2. Assemble base of the frame, as shown below:
 
 <img src="https://github.com/GummiFactory/docs/blob/master/images/unboxing/bottom_view.jpg" width="500">
 
