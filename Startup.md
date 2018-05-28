@@ -35,3 +35,7 @@ Under construction...
 <img src="https://github.com/GummiFactory/docs/blob/master/images/unboxing/tconnection.jpg" width="500">
 
 <img src="https://github.com/GummiFactory/docs/blob/master/images/unboxing/estop.jpg" width="500">
+
+<img src="https://github.com/GummiFactory/docs/blob/master/images/unboxing/dbus.jpg" width="500">
+
+<img src="https://github.com/GummiFactory/docs/blob/master/images/general/left_side.jpg" width="500">
