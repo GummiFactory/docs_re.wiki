@@ -20,4 +20,5 @@ Under construction...
 
 <img src="https://github.com/GummiFactory/docs/blob/master/images/unboxing/table_mount.jpg" width="500">
 
+<img src="https://github.com/GummiFactory/docs/blob/master/images/unboxing/full_structure.jpg" width="500">
 
