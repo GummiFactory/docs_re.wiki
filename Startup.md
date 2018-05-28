@@ -2,7 +2,7 @@
 * Please connect with a GummiFactory representative for your first startup
 * For further information, and in particular for customising the arm, see the [GummiArmCE Wiki](https://github.com/GummiArmCE/docs/wiki).
 
-#### 1. Install ROS prerequisites and GummiArmCE packages
+#### 0. (Install only) Install ROS prerequisites and GummiArmCE packages
 * See GummiArmCE Wiki [Installing page](https://github.com/GummiArmCE/docs/wiki/Installing).
 * **Important:** get your clone-specific configuration for your *base* and end-effector (*ee*) by checking out the respective branch, e.g. for Ilmarinen:
 
@@ -10,7 +10,7 @@
 
     `git checkout ilmarinen`
 
-#### 2. Position joints and pre-tension the tendons
+#### 1. Position joints and pre-tension the tendons
 * Move each joint to loosely (± 15 degrees) match the start-up pose shown below:
 
     ![Startup pose](https://github.com/GummiFactory/docs_re/blob/master/images/startup/side.jpg)
@@ -31,13 +31,13 @@
         <img src="https://github.com/GummiFactory/docs/blob/master/images/startup/shoulder_roll_left.jpg" width="300">
         <img src="https://github.com/GummiFactory/docs/blob/master/images/startup/shoulder_roll_right.jpg" width="300">
 
-#### 3. Power and connect the USB hub to your computer
+#### 2. Power and connect the USB hub to your computer
 
-#### 4. Power up the arm
+#### 3. Power up the arm
 * Connect the 12V power supply (Jack connector)
 * Unblock the estop button (if blocked)
 
-#### 5. Startup Dynamixel manager and controllers
+#### 4. Startup Dynamixel manager and controllers
 * Launch Dynamixel manager:
 
     `roslaunch gummi_base_template manager.launch`
@@ -46,14 +46,14 @@
 
     `roslaunch gummi_base_template controllers.launch`
 
-#### 6. Startup GummiArm interface node 
+#### 5. Startup GummiArm interface node 
 * The arm will go through a startup sequence, tensioning each tendon, then to resting pose. 
 
      `roslaunch gummi_interface gummi.launch`
 
 * **Important:** Push the estop button if the arm does not startup as expected.
 
-#### 7. Startup HMI node 
+#### 6. (Optional) startup HMI node 
 * This node starts up a visual interface for controlling the joint angles (and co-contractions)
 
     `roslaunch gummi_interface hmi.launch`
