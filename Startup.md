@@ -2,6 +2,11 @@
 
 #### 1. Install ROS prerequisites and GummiArmCE packages
 * See GummiArmCE Wiki [Installing page](https://github.com/GummiArmCE/docs/wiki/Installing).
+* **Important:** get your clone-specific configuration by checking out the respective branch, e.g. for Ilmarinen:
+
+    `cd src/gummi_base_template`
+    `git pull origin ilmarinen`
+    `git checkout ilmarinen`
 
 #### 2. Position joints and pre-tension the tendons
 * Move each joint to loosely (± 15 degrees) match the start-up pose shown below:
