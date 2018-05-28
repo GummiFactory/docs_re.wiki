@@ -5,8 +5,13 @@
 
 #### 2. Pre-tension the tendons
 * Move each joint to loosely match the start-up pose shown below:
+
+![Startup pose](https://github.com/GummiFactory/docs_re/blob/master/images/startup/side.jpg)
+
 * Manually rotate actuator pulleys until tendons are resonably tight
 * Make sure tendons enter onto the actuator wheels as per images below:
+
+
 
 #### 4. Connect the USB hub to your computer
 
