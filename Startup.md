@@ -31,13 +31,12 @@
         <img src="https://github.com/GummiFactory/docs/blob/master/images/startup/shoulder_roll_left.jpg" width="300">
         <img src="https://github.com/GummiFactory/docs/blob/master/images/startup/shoulder_roll_right.jpg" width="300">
 
-#### 2. Power and connect the USB hub to your computer
-
-#### 3. Power up the arm
-* Connect the 12V power supply (Jack connector)
+#### 2. Power up 
+* Power and connect the USB hub to your computer
+* Connect the 12V power supply for the arm (Jack connector)
 * Unblock the estop button (if blocked)
 
-#### 4. Startup Dynamixel manager and controllers
+#### 3. Startup Dynamixel manager and controllers
 * Launch Dynamixel manager:
 
     `roslaunch gummi_base_template manager.launch`
@@ -46,14 +45,14 @@
 
     `roslaunch gummi_base_template controllers.launch`
 
-#### 5. Startup GummiArm interface node 
+#### 4. Startup GummiArm interface node 
 * The arm will go through a startup sequence, tensioning each tendon, then to resting pose. 
 
      `roslaunch gummi_interface gummi.launch`
 
 * **Important:** Push the estop button if the arm does not startup as expected.
 
-#### 6. (Optional) startup HMI node 
+#### 5. (Optional) startup HMI node 
 * This node starts up a visual interface for controlling the joint angles (and co-contractions)
 
     `roslaunch gummi_interface hmi.launch`
