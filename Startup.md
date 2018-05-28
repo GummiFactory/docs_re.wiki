@@ -4,9 +4,7 @@
 
 #### 1. Install ROS prerequisites and GummiArmCE packages
 * See GummiArmCE Wiki [Installing page](https://github.com/GummiArmCE/docs/wiki/Installing).
-* **Important:** get your clone-specific configuration for your base by checking out the respective branch, e.g. for Ilmarinen:
-
-    `cd src/gummi_base_template`
+* **Important:** get your clone-specific configuration for your *base* and end-effector (*ee*) by checking out the respective branch, e.g. for Ilmarinen:
 
     `git pull origin ilmarinen`
 
