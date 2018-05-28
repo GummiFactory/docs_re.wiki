@@ -1,7 +1,5 @@
 Under construction...
 
-<img src="https://github.com/GummiFactory/docs/blob/master/images/startup/side.jpg" width="500">
-
 <img src="https://github.com/GummiFactory/docs/blob/master/images/unboxing/bottom_view.jpg" width="500">
 
 <img src="https://github.com/GummiFactory/docs/blob/master/images/unboxing/bottom_of_frame.jpg" width="500">
