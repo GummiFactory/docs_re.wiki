@@ -45,6 +45,6 @@
      `roslaunch gummi_interface gummi.launch`
 
 #### 6. Startup HMI node 
-* This node starts up a visual interface for controlling the joint angle (and co-contraction) of each joint.
+* This node starts up a visual interface for controlling the joint angles (and co-contractions)
 
     `roslaunch gummi_interface hmi.launch`
