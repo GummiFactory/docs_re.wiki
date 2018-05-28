@@ -5,7 +5,9 @@
 * **Important:** get your clone-specific configuration by checking out the respective branch, e.g. for Ilmarinen:
 
     `cd src/gummi_base_template`
+
     `git pull origin ilmarinen`
+
     `git checkout ilmarinen`
 
 #### 2. Position joints and pre-tension the tendons
