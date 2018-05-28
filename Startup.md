@@ -6,12 +6,23 @@
 #### 2. Pre-tension the tendons
 * Move each joint to loosely match the start-up pose shown below:
 
-![Startup pose](https://github.com/GummiFactory/docs_re/blob/master/images/startup/side.jpg)
+    ![Startup pose](https://github.com/GummiFactory/docs_re/blob/master/images/startup/side.jpg)
 
 * Manually rotate actuator pulleys until tendons are resonably tight
 * Make sure tendons enter onto the actuator wheels as per images below:
+    * Shoulder yaw
 
+        <img src="https://github.com/GummiFactory/docs/blob/master/images/startup/shoulder_yaw.jpg" width="300">
+   
+     * Shoulder pitch
 
+        <img src="https://github.com/GummiFactory/docs/blob/master/images/startup/shoulder_pitch_top.jpg" width="300">
+        <img src="https://github.com/GummiFactory/docs/blob/master/images/startup/shoulder_pitch_bottom.jpg" width="300">
+    
+    * Shoulder roll
+
+        <img src="https://github.com/GummiFactory/docs/blob/master/images/startup/shoulder_roll_left.jpg" width="300">
+        <img src="https://github.com/GummiFactory/docs/blob/master/images/startup/shoulder_roll_right.jpg" width="300">
 
 #### 4. Connect the USB hub to your computer
 
