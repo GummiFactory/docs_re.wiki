@@ -6,9 +6,7 @@
 * See GummiArmCE Wiki [Installing page](https://github.com/GummiArmCE/docs/wiki/Installing).
 * **Important:** get your clone-specific configuration for your *base* and end-effector (*ee*) by checking out the respective branch, e.g. for Ilmarinen:
 
-    `git pull origin ilmarinen`
-
-    `git checkout ilmarinen`
+    `git checkout --track origin/ilmarinen`
 
 #### 1. Position joints and pre-tension the tendons
 * Move each joint to loosely (± 15 degrees) match the start-up pose shown below:
