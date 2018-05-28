@@ -54,6 +54,6 @@
 
 <img src="https://github.com/GummiFactory/docs/blob/master/images/unboxing/estop.jpg" width="500">
 
-11. Enjoy the sight of the full system , and move onto startup with a GummiFactory representative!
+11. Enjoy the sight of the full system, and move onto [startup](https://github.com/GummiFactory/docs_re/wiki/Startup) with a GummiFactory representative!
 
 <img src="https://github.com/GummiFactory/docs/blob/master/images/general/left_side.jpg" width="500">
