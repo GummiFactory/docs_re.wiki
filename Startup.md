@@ -1,4 +1,6 @@
-**Note:** These are startup instructions for the GummiArmRE product. For further information, and in particular for customising the arm, see the [GummiArmCE Wiki](https://github.com/GummiArmCE/docs/wiki).
+**Note:** These are startup instructions for the GummiArmRE product
+* Please connect with a GummiFactory representative for your first startup
+* For further information, and in particular for customising the arm, see the [GummiArmCE Wiki](https://github.com/GummiArmCE/docs/wiki).
 
 #### 1. Install ROS prerequisites and GummiArmCE packages
 * See GummiArmCE Wiki [Installing page](https://github.com/GummiArmCE/docs/wiki/Installing).
