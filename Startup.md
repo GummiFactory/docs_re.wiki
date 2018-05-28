@@ -12,5 +12,12 @@ Under construction...
 
 <img src="https://github.com/GummiFactory/docs/blob/master/images/unboxing/arm_inserted_bottom.jpg" width="500">
 
+<img src="https://github.com/GummiFactory/docs/blob/master/images/unboxing/angle_covers.jpg" width="500">
+
+<img src="https://github.com/GummiFactory/docs/blob/master/images/unboxing/power_mount.jpg" width="500">
+
+
+
+
 
 
