@@ -2,7 +2,7 @@
 * Please connect with a GummiFactory representative for your first startup
 * For further information, and in particular for customising the arm, see the [GummiArmCE Wiki](https://github.com/GummiArmCE/docs/wiki).
 
-#### 0. (Install only) Install ROS prerequisites and GummiArmCE packages
+#### 0. (Install only) install ROS prerequisites and GummiArmCE packages
 * See GummiArmCE Wiki [Installing page](https://github.com/GummiArmCE/docs/wiki/Installing).
 * **Important:** get your clone-specific configuration for your *base* and end-effector (*ee*) by checking out the respective branch, e.g. for Ilmarinen:
 
