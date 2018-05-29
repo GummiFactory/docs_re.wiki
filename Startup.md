@@ -9,7 +9,7 @@
 
     `git checkout --track origin/ilmarinen`
 
-* Add the current user to the `dialout` group (allowing it to access the U2D2 adapter), then log out and in again for changes to take effect:
+* Add the current user to the `dialout` group (allowing it to access the U2D2 adapter), then log out and in again for the changes to take effect:
 
     `sudo usermod -a -G dialout $USER`
 
