@@ -9,6 +9,11 @@
 
     `git checkout --track origin/ilmarinen`
 
+
+* Add the current user to the `dialout` group (allowing it to access the U2D2 adapter), then log out and in again:
+
+    `sudo usermod -a -G dialout $USER`
+
 #### 1. Position joints and pre-tension the tendons
 * Move each joint to loosely (± 15 degrees) match the start-up pose shown below:
 
