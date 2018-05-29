@@ -5,7 +5,7 @@
 #### 0. (Install only) install ROS prerequisites and GummiArmCE packages
 * GummiArmRE is currently supported on Ubuntu 16.04, and ROS Kinetic Kame
 * See GummiArmCE Wiki [Installing page](https://github.com/GummiArmCE/docs/wiki/Installing).
-* **Important:** get your clone-specific configuration for your *base* and end-effector (*ee*) by checking out the respective branch, e.g. for Ilmarinen:
+* **Important:** get your clone-specific configuration for both your *base* and end-effector (*ee*) by checking out the respective branch, e.g. for Ilmarinen:
 
     `git checkout --track origin/ilmarinen`
 
