@@ -1,2 +1,3 @@
-TODO
+#### 0. Startup Arduino for hand pressure-sensor (e.g. if connected to /dev/ttyUSB3):
 
+    `rosrun rosserial_python serial_node.py /dev/ttyUSB3`
