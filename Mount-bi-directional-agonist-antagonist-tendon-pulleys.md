@@ -12,12 +12,12 @@ Initial conditions: Unscrew and separate the pulleys from the joint actuators in
 
 3. TODO
 
-[[https://github.com/GummiArmCE/docs/blob/master/images/threading_tendons.JPG|alt=threading tendons]]
+[[https://github.com/GummiFactory/docs_re/blob/master/images/configuration/threading_tendons.JPG|alt=threading tendons]]
 
-[[https://github.com/GummiArmCE/docs/blob/master/images/back_tendon.JPG|alt=back tendon]]
+[[https://github.com/GummiFactory/docs_re/blob/master/images/configuration/back_tendon.JPG|alt=back tendon]]
 
-[[https://github.com/GummiArmCE/docs/blob/master/images/back_tendon_fit.JPG|alt=back tendon fitted]]
+[[https://github.com/GummiFactory/docs_re/blob/master/images/configuration/back_tendon_fit.JPG|alt=back tendon fitted]]
 
-[[https://github.com/GummiArmCE/docs/blob/master/images/front_tendon.JPG|alt=front tendon]]
+[[https://github.com/GummiFactory/docs_re/blob/master/images/configuration/front_tendon.JPG|alt=front tendon]]
 
-[[https://github.com/GummiArmCE/docs/blob/master/images/both_tendons.JPG|alt=both tendons]]
+[[https://github.com/GummiFactory/docs_re/blob/master/images/configuration/both_tendons.JPG|alt=both tendons]]
